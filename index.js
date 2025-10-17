@@ -11,6 +11,8 @@ app.use(cors({
 
     "http://localhost:5173",
     "http://localhost:5000",
+    "https://backend-solar-drab.vercel.app",
+    "https://newra-grids-solar-kappa.vercel.app"
   ],
   methods: ["GET", "POST", "PUT", "DELETE", "PATCH"],
   credentials: true,
